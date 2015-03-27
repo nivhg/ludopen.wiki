@@ -1,3 +1,3 @@
-https://wiki.ludopen.googlecode.com/hg/captures/membre.PNG
+![](https://github.com/nivhg/ludopen/blob/master/images/membre.PNG)
 
 Interface membre

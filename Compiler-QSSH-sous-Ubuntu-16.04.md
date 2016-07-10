@@ -1,8 +1,8 @@
-Installation des packages pré-requis :
+# Installation des packages pré-requis :
 
 sudo apt-get qt5-qmake qt5-default
 
-Télécharger et décompresser les sources de QSSH dans le dossier QSsh-master :
+# Télécharger et décompresser les sources de QSSH dans le dossier QSsh-master :
 https://github.com/lvklabs/QSsh/archive/master.zip
 
 mkdir QSsh-master-build

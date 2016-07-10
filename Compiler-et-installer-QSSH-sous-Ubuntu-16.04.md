@@ -12,3 +12,5 @@ https://github.com/lvklabs/QSsh/archive/master.zip
 `qmake -qt=5 ../QSsh-master/qssh.pro`
 
 `make`
+
+`make install`

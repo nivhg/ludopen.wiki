@@ -9,6 +9,6 @@ https://github.com/lvklabs/QSsh/archive/master.zip
 
 `cd QSsh-master-build`
 
-`qmake -qt=5 QSsh-master/qssh.pro`
+`qmake -qt=5 ../QSsh-master/qssh.pro`
 
 `make`

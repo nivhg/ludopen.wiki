@@ -13,4 +13,6 @@ https://github.com/lvklabs/QSsh/archive/master.zip
 
 `make`
 
-`make install`
+### Installation des bibliothèques sur le système :
+
+`sudo cp -av lib/* /usr/lib`

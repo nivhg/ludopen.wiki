@@ -6,6 +6,9 @@
 https://github.com/lvklabs/QSsh/archive/master.zip
 
 `mkdir QSsh-master-build`
+
 `cd QSsh-master-build`
+
 `qmake -qt=5 QSsh-master/qssh.pro`
+
 `make`

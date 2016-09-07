@@ -1,6 +1,6 @@
 ### Installation des packages pré-requis :
 
-`sudo apt-get qt5-qmake qt5-default`
+`sudo apt-get qt5-qmake qt5-default`libqt5sql5-mysql
 
 ### Télécharger et décompresser les sources de QSSH dans le dossier QSsh-master :
 https://github.com/lvklabs/QSsh/archive/master.zip

@@ -5,6 +5,8 @@
 ### Télécharger et décompresser les sources de QSSH dans le dossier QSsh-master :
 https://github.com/lvklabs/QSsh/archive/master.zip
 
+`cd QSsh-master`
+
 `mkdir QSsh-master-build`
 
 `cd QSsh-master-build`

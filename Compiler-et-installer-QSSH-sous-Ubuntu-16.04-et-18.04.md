@@ -1,6 +1,13 @@
 ### Installation des packages pré-requis :
 
-`sudo apt-get install qt5-qmake qt5-default libqt5sql5-mysql g++ make libbotan-2-dev`
+`sudo apt-get install qt5-qmake qt5-default libqt5sql5-mysql g++ make`
+
+`sudo apt-get install libbotan-2-dev`
+Si ça ne marche pas, faire :
+`sudo apt-get install libbotan-2-4`
+et
+`cd /usr/lib`
+`ln -s libbotan-2.so.4.4.0 libbotan-2.so`
 
 ### Télécharger et décompresser les sources de QSSH dans le dossier QSsh-master :
 https://github.com/lvklabs/QSsh/archive/master.zip

@@ -1,6 +1,6 @@
 # Introduction #
 
-Cette page explique comment installer la version de démonstration de ludopen, qui est plus facile à installer car la base de donnée est hébergée sur un de nos serveurs.
+Cette page explique comment installer Ludopen sous Windows.
 
 # Details #
 
@@ -10,12 +10,12 @@ Télécharger et installer les bibliothèques C++ sur cette page :
 
 http://www.microsoft.com/fr-FR/download/details.aspx?id=5555
 
+## Installation Mysql et configuration de la base de données ##
+
+A compléter
+
 ## Installation de Ludopen ##
 
   * Télécharger le fichier ZIP ci-dessous et l'extraire dans "c:\program files" :
-http://78.228.160.106/ludopen/ludopen_2014.05.16.zip
+http://ludotheque-savenay.fr/ludopen/ludopen%20v01.09.2014.zip
   * Lancer le fichier "c:\Program Files\ludopen\Ludopen.exe" et voilà !
-
-Le manuel du logiciel est disponible ici :
-
-http://78.228.160.106/ludopen/Manuel_ludopen.pdf

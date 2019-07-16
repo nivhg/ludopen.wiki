@@ -6,4 +6,6 @@ https://github.com/nivhg/ludopen/wiki/Compiler-et-installer-QSSH-sous-Ubuntu-16.
 `sudo apt-get install cmake`
 - Installer la bibliothèque MySQL de QT :
 `sudo apt-get install libqt5sql5-mysql`
+- Installer les bibliothèques Multimédia et script de QT :
+`sudo apt-get install qtscript5-dev qtmultimedia5-dev`
 - Si vous avez déjà un config.ini, le placer dans /home/_votre utilisateur_/.local/share/data/ludopen/

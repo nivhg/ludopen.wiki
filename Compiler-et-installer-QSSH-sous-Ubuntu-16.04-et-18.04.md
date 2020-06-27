@@ -1,6 +1,6 @@
 ### Installation des packages pré-requis :
 
-`sudo apt-get install qt5-qmake qt5-default libqt5sql5-mysql g++ make`
+`sudo apt-get install qt5-qmake qt5-default libqt5sql5-mysql libqt5multimedia5 g++ make`
 
 `sudo apt-get install libbotan-2-dev`
 

@@ -27,7 +27,7 @@ https://github.com/lvklabs/QSsh/archive/master.zip
 
 `make`
 
-Si vous avez l'erreur "error: ‘Keyed_Filter’ in namespace ‘Botan’ does not name a type", editer le fichier QSsh-master/src/libs/ssh/sshcryptofacility_p.h et ajouter la ligne suivante en début de fichier : #include <botan/filters.h>
+Si vous avez l'erreur "error: ‘Keyed_Filter’ in namespace ‘Botan’ does not name a type", editer le fichier `QSsh-master/src/libs/ssh/sshcryptofacility_p.h` et ajouter la ligne suivante en début de fichier : `#include <botan/filters.h>`
 
 ### Installation des bibliothèques sur le système :
 

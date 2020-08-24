@@ -27,6 +27,14 @@ https://github.com/lvklabs/QSsh/archive/master.zip
 
 `make`
 
+Si vous avez l'erreur "error: ‘Keyed_Filter’ in namespace ‘Botan’ does not name a type", editer le fichier QSsh-master/src/libs/ssh/sshcryptofacility_p.h et ajouter la ligne suivante en début de fichier : #include <botan/filters.h>
+
 ### Installation des bibliothèques sur le système :
 
-`sudo cp -av lib/* /usr/lib`
+`sudo make install`
+
+Créer un nouveau fichier /etc/ld.so.conf.d/qt.conf et ajouter la ligne :
+`/lib/qtcreator`
+
+Puis taper :
+`sudo ldconfig`

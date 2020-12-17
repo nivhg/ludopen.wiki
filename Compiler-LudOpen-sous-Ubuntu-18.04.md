@@ -1,5 +1,5 @@
 - Installer et compiler QSSH :
-https://github.com/nivhg/ludopen/wiki/Compiler-et-installer-QSSH-sous-Ubuntu-16.04-et-18.04
+https://github.com/nivhg/ludopen/wiki/Compiler-et-installer-QSSH-sous-Ubuntu
 - Installer QTCreator :
 `sudo apt-get install qtcreator`
 - Installer cmake :

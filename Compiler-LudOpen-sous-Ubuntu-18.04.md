@@ -1,14 +1,41 @@
-- Installer et compiler QSSH :
+
 https://github.com/nivhg/ludopen/wiki/Compiler-et-installer-QSSH-sous-Ubuntu
-- Installer QTCreator :
-`sudo apt-get install qtcreator`
-- Installer cmake :
-`sudo apt-get install cmake`
-- Installer la bibliothèque MySQL de QT :
-`sudo apt-get install libqt5sql5-mysql`
-- Installer les bibliothèques Multimédia, designer et script de QT :
-`sudo apt-get install qtscript5-dev qttools5-* qtmultimedia5-dev`
-- Si vous avez déjà un config.ini, le placer dans /home/_votre utilisateur_/.local/share/data/ludopen/
-- Télécharger les sources dans le dossier ludopen :
-`git clone https://github.com/nivhg/ludopen.git`
-- Lancer qt-creator et ouvrir le fichier ludopen.pro et lancer la compilation
+
+## Ubuntu 18.04
+sudo apt-get install qt5-qmake libqt5multimedia5 libqt5script5 g++ make libbotan-2-dev qtbase5-dev qt5-default 
+
+## Ubuntu 22.04 (qt5-default indisponible)
+sudo apt-get install qt5-qmake libqt5multimedia5 libqt5script5 g++ make libbotan-2-dev qtbase5-dev
+
+## Installation des bibliothèques sur le système :
+sudo make install
+echo "/lib/qtcreator" | sudo tee -a /etc/ld.so.conf.d/qtcreator.conf
+
+---
+
+https://github.com/nivhg/ludopen/wiki/Compiler-LudOpen-sous-Ubuntu-18.04
+
+```
+sudo apt install qtcreator cmake libqt5sql5-mysql qtscript5-dev qttools5-dev qtmultimedia5-dev qtbase5-private-dev libssh-dev git
+```
+
+### Si erreur ‘X509’:
+
+```
+../../../../src/libs/ssh/sshkeygenerator.cpp:114:20: error: ‘X509’ has not been declared
+  114 |         pipe.write(X509::PEM_encode(*key));
+```
+
+Ajouter cette ligne au fichier src/libs/ssh/sshkeygenerator.cpp:
+```
+#include <botan/x509_key.h>
+```
+
+### Si erreur de conflit sur les paquets "qtbase5-private-dev" / "udev"
+
+Installer dans l'ordre:
+
+```
+sudo apt install udev
+sudo apt install qtbase5-private-dev
+```
